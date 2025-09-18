@@ -1,0 +1,70 @@
+// {
+//   // Visit https://aka.ms/tsconfig to read more about this file
+//   "compilerOptions": {
+//     // File Layout
+//     // "rootDir": "./src",
+//     // "outDir": "./dist",
+
+//     // Environment Settings
+//     // See also https://aka.ms/tsconfig/module
+//     "module": "nodenext",
+//     "target": "esnext",
+//     "types": [],
+//     // For nodejs:
+//     // "lib": ["esnext"],
+//     // "types": ["node"],
+//     // and npm install -D @types/node
+
+//     // Other Outputs
+//     "sourceMap": true,
+//     "declaration": true,
+//     "declarationMap": true,
+
+//     // Stricter Typechecking Options
+//     "noUncheckedIndexedAccess": true,
+//     "exactOptionalPropertyTypes": true,
+
+//     // Style Options
+//     // "noImplicitReturns": true,
+//     // "noImplicitOverride": true,
+//     // "noUnusedLocals": true,
+//     // "noUnusedParameters": true,
+//     // "noFallthroughCasesInSwitch": true,
+//     // "noPropertyAccessFromIndexSignature": true,
+
+//     // Recommended Options
+//     "strict": true,
+//     "jsx": "react-jsx",
+//     "verbatimModuleSyntax": true,
+//     "isolatedModules": true,
+//     "noUncheckedSideEffectImports": true,
+//     "moduleDetection": "force",
+//     "skipLibCheck": true,
+//   }
+// }
+
+
+
+
+{
+  "compilerOptions": {
+    "target": "ES2020",                     // Modern JavaScript output
+    "module": "nodenext",                   // Matches Node.js ESM/CJS rules
+    "moduleResolution": "node16",           // Required for nodenext
+    "outDir": "./dist",                     // Compiled JS goes here
+    "rootDir": "./",                        // Treat this folder as source root
+    "declaration": true,                    // Generate .d.ts for type support
+    "declarationMap": true,                 // Sourcemaps for .d.ts
+    "sourceMap": true,                      // Allow debugging back to TS
+    "esModuleInterop": true,                // Default import support for CJS
+    "forceConsistentCasingInFileNames": true,
+    "strict": true,                         // Strong typing checks
+    "skipLibCheck": true,                   // Speed up build
+    "resolveJsonModule": true,              // Allow importing JSON
+    "types": ["node"],                      // Node.js global types
+    "noEmitOnError": true                   // Don’t emit JS if TS errors
+  },
+  "include": ["./**/*.ts"],
+  "exclude": ["node_modules", "dist", "**/*.test.ts"]
+}
+
